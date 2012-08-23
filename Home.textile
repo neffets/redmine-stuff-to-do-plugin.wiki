@@ -31,7 +31,7 @@ It would really be helpful if the Redmine contextual menu was made available by 
 
 I really enjoy working with this plugin!
 
-*Issue #4 - Problems loanding the page
+*Issue #4 - Problems loanding the page*
 
 Sorry for putting my problem here but I have not found elsewhere. I installed this plugin and all works perfect but I can not get into "stuff-to-do" in my redmine. The error in Firefox is:
 

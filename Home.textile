@@ -104,5 +104,8 @@ ActionController::RoutingError (uninitialized constant StuffToDoController):
 
 Thanks :)
 
+I am also facing Issue #4
+Any updates?
+
 Thanks,
 -Adam

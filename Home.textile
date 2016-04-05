@@ -109,3 +109,8 @@ Any updates?
 
 Thanks,
 -Adam
+
+*Issue #5 Compatibility with Redmine 3.*
+
+Any Update about this problem, I tried with multiple forks and none of them are compatible with Redmine 3.
+Thanks.
